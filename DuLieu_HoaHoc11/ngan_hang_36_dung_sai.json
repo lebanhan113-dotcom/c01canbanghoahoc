@@ -1,0 +1,367 @@
+{
+  "title": "Đúng–Sai Chương 1 – Hóa học 11",
+  "count": 36,
+  "provenance": "Biên soạn từ các kiến thức thuộc 3 tài liệu, không phải câu trích nguyên văn",
+  "questions": [
+    {
+      "id": "TF11_P1_001",
+      "source_part": 1,
+      "level": "Nhận biết",
+      "prompt": "Ở trạng thái cân bằng hóa học, phản ứng thuận và phản ứng nghịch vẫn tiếp tục xảy ra.",
+      "answer": true,
+      "explanation": "Cân bằng hóa học là cân bằng động: hai chiều vẫn xảy ra với tốc độ bằng nhau.",
+      "topic": "Cân bằng động",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_002",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Khi hệ đạt cân bằng, nồng độ của tất cả chất tham gia luôn bằng nồng độ của tất cả sản phẩm.",
+      "answer": false,
+      "explanation": "Nồng độ từng chất không đổi theo thời gian nhưng không bắt buộc bằng nhau.",
+      "topic": "Cân bằng động",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_003",
+      "source_part": 1,
+      "level": "Nhận biết",
+      "prompt": "Ở cân bằng động, tốc độ phản ứng thuận bằng tốc độ phản ứng nghịch.",
+      "answer": true,
+      "explanation": "Điều kiện động học để cân bằng là v_thuận = v_nghịch.",
+      "topic": "Cân bằng động",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_004",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Với một phản ứng xác định, hằng số cân bằng Kc chỉ phụ thuộc nhiệt độ.",
+      "answer": true,
+      "explanation": "Ở nhiệt độ cho trước, Kc không đổi khi chỉ thay đổi nồng độ hoặc áp suất.",
+      "topic": "Hằng số cân bằng",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_005",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Khi viết Kc cho C(r) + CO₂(k) ⇌ 2CO(k), phải đưa nồng độ C(r) vào mẫu số.",
+      "answer": false,
+      "explanation": "Chất rắn tinh khiết không xuất hiện trong biểu thức Kc; Kc = [CO]²/[CO₂].",
+      "topic": "Hằng số cân bằng",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_006",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Thêm chất xúc tác làm cân bằng hóa học chuyển dịch theo chiều thuận.",
+      "answer": false,
+      "explanation": "Xúc tác có thể làm tăng tốc độ cả hai chiều nhưng không làm thay đổi vị trí cân bằng.",
+      "topic": "Le Châtelier",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_007",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Với N₂(k) + 3H₂(k) ⇌ 2NH₃(k), tăng áp suất bằng cách giảm thể tích làm cân bằng chuyển dịch thuận.",
+      "answer": true,
+      "explanation": "Vế trái có 4 mol khí, vế phải 2 mol khí; nén bình ưu tiên chiều giảm mol khí.",
+      "topic": "Áp suất",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_008",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Với CO(k) + H₂O(k) ⇌ CO₂(k) + H₂(k), nén bình ở nhiệt độ không đổi làm cân bằng chuyển dịch.",
+      "answer": false,
+      "explanation": "Hai vế có cùng tổng số mol khí (2 và 2), nên thay đổi thể tích không làm chuyển dịch cân bằng lý tưởng.",
+      "topic": "Áp suất",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_009",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Với 2SO₂(k) + O₂(k) ⇌ 2SO₃(k), phản ứng thuận tỏa nhiệt; tăng nhiệt độ ưu tiên chiều nghịch.",
+      "answer": true,
+      "explanation": "Tăng nhiệt độ ưu tiên chiều thu nhiệt; chiều nghịch là chiều thu nhiệt.",
+      "topic": "Nhiệt độ",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_010",
+      "source_part": 1,
+      "level": "Vận dụng cao tính toán",
+      "prompt": "Ở cân bằng H₂ + I₂ ⇌ 2HI với [HI]=0,786 M và [H₂]=[I₂]=0,107 M, Kc xấp xỉ 53,96.",
+      "answer": true,
+      "explanation": "Kc = 0,786²/(0,107 × 0,107) = 53,957..., gần 53,96.",
+      "topic": "Tính Kc",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_011",
+      "source_part": 1,
+      "level": "Vận dụng tính toán",
+      "prompt": "Với H₂ + I₂ ⇌ 2HI, nếu [H₂]=0,2 M, [I₂]=0,2 M và [HI]=0,4 M ở cân bằng thì Kc = 2.",
+      "answer": false,
+      "explanation": "Kc = 0,4²/(0,2 × 0,2)=4; không phải 2.",
+      "topic": "Tính Kc",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P1_012",
+      "source_part": 1,
+      "level": "Thông hiểu",
+      "prompt": "Với 2NO₂(k) ⇌ N₂O₄(k), chiều thuận tỏa nhiệt; làm lạnh bình khiến màu nâu đỏ nhạt đi.",
+      "answer": true,
+      "explanation": "Hạ nhiệt độ ưu tiên chiều thuận tạo N₂O₄ không màu, nên màu NO₂ nâu đỏ giảm.",
+      "topic": "Nhiệt độ",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_001",
+      "source_part": 2,
+      "level": "Nhận biết",
+      "prompt": "Dung dịch NaCl dẫn điện do chứa các ion Na⁺ và Cl⁻ có khả năng chuyển động.",
+      "answer": true,
+      "explanation": "NaCl điện li thành Na⁺ và Cl⁻ trong nước.",
+      "topic": "Sự điện li",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_002",
+      "source_part": 2,
+      "level": "Nhận biết",
+      "prompt": "Dung dịch saccharose C₁₂H₂₂O₁₁ là dung dịch chất điện li mạnh.",
+      "answer": false,
+      "explanation": "Saccharose hòa tan thành phân tử, không điện li tạo ion.",
+      "topic": "Sự điện li",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_003",
+      "source_part": 2,
+      "level": "Thông hiểu",
+      "prompt": "CH₃COOH là acid yếu nên chỉ điện li một phần trong nước.",
+      "answer": true,
+      "explanation": "Cân bằng điện li CH₃COOH + H₂O ⇌ CH₃COO⁻ + H₃O⁺.",
+      "topic": "Điện li yếu",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_004",
+      "source_part": 2,
+      "level": "Thông hiểu",
+      "prompt": "HCl trong nước được xếp vào nhóm chất điện li yếu.",
+      "answer": false,
+      "explanation": "HCl là acid mạnh, điện li gần như hoàn toàn trong nước.",
+      "topic": "Điện li mạnh",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_005",
+      "source_part": 2,
+      "level": "Nhận biết",
+      "prompt": "Ethanol C₂H₅OH hòa tan trong nước nhưng không được xem là chất điện li.",
+      "answer": true,
+      "explanation": "Ethanol không tạo lượng ion đáng kể khi tan trong nước.",
+      "topic": "Không điện li",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_006",
+      "source_part": 2,
+      "level": "Vận dụng tính toán",
+      "prompt": "Dung dịch MgCl₂ 0,20 M (coi như điện li hoàn toàn) có [Cl⁻] = 0,40 M.",
+      "answer": true,
+      "explanation": "MgCl₂ → Mg²⁺ + 2Cl⁻, nên [Cl⁻] = 2 × 0,20 = 0,40 M.",
+      "topic": "Nồng độ ion",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_007",
+      "source_part": 2,
+      "level": "Vận dụng tính toán",
+      "prompt": "Dung dịch Ba(OH)₂ 0,15 M (coi như điện li hoàn toàn) có [OH⁻] = 0,15 M.",
+      "answer": false,
+      "explanation": "Ba(OH)₂ → Ba²⁺ + 2OH⁻, nên [OH⁻] = 0,30 M.",
+      "topic": "Nồng độ ion",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_008",
+      "source_part": 2,
+      "level": "Vận dụng tính toán",
+      "prompt": "Dung dịch Na₂SO₄ 0,10 M điện li hoàn toàn có [Na⁺] = 0,20 M.",
+      "answer": true,
+      "explanation": "Na₂SO₄ → 2Na⁺ + SO₄²⁻, do đó [Na⁺] = 0,20 M.",
+      "topic": "Nồng độ ion",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_009",
+      "source_part": 2,
+      "level": "Vận dụng cao tính toán",
+      "prompt": "Trộn 100 mL NaOH 0,20 M và 100 mL nước, giả sử thể tích cộng tính, thu được [OH⁻] = 0,10 M.",
+      "answer": true,
+      "explanation": "n(OH⁻)=0,100 × 0,20=0,020 mol; V=0,200 L; [OH⁻]=0,10 M.",
+      "topic": "Pha loãng",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_010",
+      "source_part": 2,
+      "level": "Vận dụng cao tính toán",
+      "prompt": "Trộn 100 mL NaOH 0,20 M với 100 mL KOH 0,20 M (thể tích cộng tính) thì [OH⁻] = 0,20 M.",
+      "answer": true,
+      "explanation": "n(OH⁻) = 0,020+0,020=0,040 mol; tổng thể tích 0,200 L ⇒ 0,20 M.",
+      "topic": "Trộn dung dịch",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_011",
+      "source_part": 2,
+      "level": "Thông hiểu",
+      "prompt": "NaCl ở trạng thái rắn khô dẫn điện tốt như dung dịch NaCl.",
+      "answer": false,
+      "explanation": "Trong tinh thể NaCl rắn, ion bị giữ tại nút mạng nên không di chuyển tự do để dẫn điện.",
+      "topic": "Chất điện li",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P2_012",
+      "source_part": 2,
+      "level": "Thông hiểu",
+      "prompt": "Phương trình điện li của CH₃COOH trong nước được biểu diễn bằng mũi tên một chiều do điện li hoàn toàn.",
+      "answer": false,
+      "explanation": "CH₃COOH là acid yếu; cân bằng điện li được biểu diễn bằng mũi tên thuận nghịch.",
+      "topic": "Điện li yếu",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_001",
+      "source_part": 3,
+      "level": "Nhận biết",
+      "prompt": "Theo Brønsted–Lowry, acid là chất có khả năng cho proton H⁺.",
+      "answer": true,
+      "explanation": "Acid là chất cho H⁺; base là chất nhận H⁺.",
+      "topic": "Acid–base",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_002",
+      "source_part": 3,
+      "level": "Nhận biết",
+      "prompt": "Theo Brønsted–Lowry, NH₃ là base vì có thể nhận proton H⁺.",
+      "answer": true,
+      "explanation": "NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, NH₃ nhận H⁺ từ nước.",
+      "topic": "Acid–base",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_003",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Trong NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺, NH₄⁺ đóng vai trò base.",
+      "answer": false,
+      "explanation": "NH₄⁺ cho proton để tạo NH₃ nên là acid ở chiều thuận.",
+      "topic": "Acid–base",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_004",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Ion HCO₃⁻ có thể đóng vai trò acid hoặc base tùy chất phản ứng.",
+      "answer": true,
+      "explanation": "HCO₃⁻ có thể cho H⁺ thành CO₃²⁻ hoặc nhận H⁺ thành H₂CO₃.",
+      "topic": "Lưỡng tính",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_005",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Trong CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻, CH₃COO⁻ là base.",
+      "answer": true,
+      "explanation": "CH₃COO⁻ nhận H⁺ từ nước để tạo CH₃COOH.",
+      "topic": "Thủy phân muối",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_006",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Dung dịch NH₄Cl thường có môi trường base vì NH₄⁺ bị thủy phân.",
+      "answer": false,
+      "explanation": "NH₄⁺ thủy phân tạo H₃O⁺, dung dịch có môi trường acid.",
+      "topic": "Thủy phân muối",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_007",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Dung dịch Na₂CO₃ có môi trường base do ion CO₃²⁻ nhận H⁺ từ nước.",
+      "answer": true,
+      "explanation": "CO₃²⁻ + H₂O ⇌ HCO₃⁻ + OH⁻ nên dung dịch có tính base.",
+      "topic": "Thủy phân muối",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_008",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Dung dịch KNO₃ tinh khiết trong nước có môi trường acid mạnh vì K⁺ và NO₃⁻ đều bị thủy phân.",
+      "answer": false,
+      "explanation": "K⁺ và NO₃⁻ hầu như không bị thủy phân; dung dịch gần trung tính.",
+      "topic": "Môi trường dung dịch",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_009",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Dung dịch Fe(NO₃)₃ thường có môi trường acid do Fe³⁺ thủy phân trong nước.",
+      "answer": true,
+      "explanation": "Fe³⁺ bị thủy phân tạo H₃O⁺; NO₃⁻ không đóng góp tính base đáng kể.",
+      "topic": "Thủy phân muối",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_010",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Nước Javel chứa NaClO có môi trường base do ClO⁻ phản ứng với nước tạo OH⁻.",
+      "answer": true,
+      "explanation": "ClO⁻ + H₂O ⇌ HClO + OH⁻.",
+      "topic": "Ứng dụng acid–base",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_011",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "H₂O chỉ có thể làm acid mà không thể làm base theo Brønsted–Lowry.",
+      "answer": false,
+      "explanation": "H₂O có khả năng cho hoặc nhận proton, nên có tính lưỡng tính.",
+      "topic": "Acid–base",
+      "origin_type": "derived_checked"
+    },
+    {
+      "id": "TF11_P3_012",
+      "source_part": 3,
+      "level": "Thông hiểu",
+      "prompt": "Trong NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, cặp acid–base liên hợp là NH₄⁺/NH₃.",
+      "answer": true,
+      "explanation": "NH₄⁺ và NH₃ khác nhau đúng một proton H⁺.",
+      "topic": "Cặp liên hợp",
+      "origin_type": "derived_checked"
+    }
+  ]
+}
